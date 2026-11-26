@@ -1,14 +1,14 @@
-# Кучи и бинарные деревья. HW5
+# Динамическое программировние. HW6
 
 ```
 ├── CMakeLists.txt                  # сброка проекта    
-├── coin_exchange.hpp
-├── greatest_sequence.hpp
-├── main.cpp
-├── maximum_palindrom.hpp
-├── pascal_triangle.hpp
-├── README.md
-└── unit_tests.cpp
+├── coin_exchange.hpp               # задача на обмен монетами
+├── greatest_sequence.hpp           # наибольшая возрастающая последовательность
+├── main.cpp                        # main
+├── maximum_palindrom.hpp           # длина наибольшего палиндрома в строке
+├── pascal_triangle.hpp             # треугольник Паскаля
+├── README.md                       # README
+└── unit_tests.cpp                  # unit тесты
 ```
 
 ## Сборка проекта
