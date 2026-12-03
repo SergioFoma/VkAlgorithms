@@ -1,0 +1,285 @@
+{
+  "tests": 51,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "FindCycleTest",
+      "tests": 14,
+      "testsuite": [
+        {
+          "name": "EmptyGraph",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 73
+        },
+        {
+          "name": "SingleNodeWithoutEdges",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 78
+        },
+        {
+          "name": "SingleEdgeIsNotCycle",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 83
+        },
+        {
+          "name": "PathIsNotCycle",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 89
+        },
+        {
+          "name": "TreeIsNotCycle",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 98
+        },
+        {
+          "name": "TwoDisconnectedTreesWithoutCycle",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 109
+        },
+        {
+          "name": "Triangle",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 118
+        },
+        {
+          "name": "Square",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 126
+        },
+        {
+          "name": "CycleWithTail",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 135
+        },
+        {
+          "name": "CompleteGraphK4",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 145
+        },
+        {
+          "name": "CycleInSecondComponent",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 156
+        },
+        {
+          "name": "LongCycle",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 167
+        },
+        {
+          "name": "WorksWithStringNodes",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 177
+        },
+        {
+          "name": "SelfLoopIsNotCycle",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 186
+        }
+      ]
+    },
+    {
+      "name": "IsTreeTest",
+      "tests": 12,
+      "testsuite": [
+        {
+          "name": "EmptyGraph",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 192
+        },
+        {
+          "name": "SingleNode",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 197
+        },
+        {
+          "name": "SingleEdge",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 202
+        },
+        {
+          "name": "Path",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 208
+        },
+        {
+          "name": "BinaryTree",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 216
+        },
+        {
+          "name": "LongPath",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 227
+        },
+        {
+          "name": "TriangleIsNotTree",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 236
+        },
+        {
+          "name": "SquareIsNotTree",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 244
+        },
+        {
+          "name": "CycleWithTailIsNotTree",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 253
+        },
+        {
+          "name": "TwoDisconnectedTreesIsNotTree",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 263
+        },
+        {
+          "name": "DisconnectedWithCycleIsNotTree",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 272
+        },
+        {
+          "name": "WorksWithStringNodes",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 283
+        }
+      ]
+    },
+    {
+      "name": "DijkstraTest",
+      "tests": 11,
+      "testsuite": [
+        {
+          "name": "EmptyGraph",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 292
+        },
+        {
+          "name": "SingleNode",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 299
+        },
+        {
+          "name": "TwoNodesUndirected",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 305
+        },
+        {
+          "name": "Path",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 313
+        },
+        {
+          "name": "ChoosesShorterAlternativePath",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 325
+        },
+        {
+          "name": "UnreachableNode",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 336
+        },
+        {
+          "name": "DirectedReachability",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 345
+        },
+        {
+          "name": "ZeroWeightEdges",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 353
+        },
+        {
+          "name": "SourceNotFirstNode",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 363
+        },
+        {
+          "name": "LargerGraph",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 373
+        },
+        {
+          "name": "WorksWithStringNodes",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 393
+        }
+      ]
+    },
+    {
+      "name": "BipartiteTest",
+      "tests": 14,
+      "testsuite": [
+        {
+          "name": "EmptyGraph",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 408
+        },
+        {
+          "name": "SingleNode",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 413
+        },
+        {
+          "name": "SingleEdge",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 418
+        },
+        {
+          "name": "Path",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 424
+        },
+        {
+          "name": "Tree",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 432
+        },
+        {
+          "name": "EvenCycle",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 443
+        },
+        {
+          "name": "OddCycleTriangle",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 452
+        },
+        {
+          "name": "OddCycleFive",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 460
+        },
+        {
+          "name": "CompleteGraphK4",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 470
+        },
+        {
+          "name": "CompleteBipartiteK33",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 481
+        },
+        {
+          "name": "DisconnectedBipartite",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 495
+        },
+        {
+          "name": "DisconnectedWithOddCycle",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 504
+        },
+        {
+          "name": "SelfLoop",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 514
+        },
+        {
+          "name": "WorksWithStringNodes",
+          "file": "\/Users\/foma\/Documents\/VkAlgorithms\/graphs\/unit_tests.cpp",
+          "line": 520
+        }
+      ]
+    }
+  ]
+}
