@@ -1,1 +1,0 @@
-/usr/bin/c++ -Wall -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/prefix_sums.dir/main.cpp.o -o prefix_sums
